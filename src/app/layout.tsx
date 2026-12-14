@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import './globals.css';
-import { SmoothScrollProvider } from '@/lib/scroll';
 
 const interTight = localFont({
   src: '../fonts/InterTight-Variable.woff2',
@@ -83,7 +82,7 @@ export default function RootLayout({
       className={`${interTight.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable}`}
     >
       <body className="bg-[var(--paper)] text-[var(--ink)] antialiased selection:bg-[var(--ink)] selection:text-[var(--paper)]">
-        <SmoothScrollProvider>{children}</SmoothScrollProvider>
+        {children}
       </body>
     </html>
   );

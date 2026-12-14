@@ -7,9 +7,10 @@ import { TechLogo, isBrand } from '@/components/ui/TechLogo';
 
 const FAMILIES: ('All' | SkillFamily)[] = [
   'All',
-  'Languages',
-  'Frameworks',
-  'Tools',
+  'Languages & Libraries',
+  'Generative & Agentic AI',
+  'Backend Development',
+  'Tools & Platforms',
 ];
 
 export function Skills() {
